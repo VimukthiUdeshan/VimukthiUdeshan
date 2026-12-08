@@ -346,7 +346,7 @@ Soil data is collected by an **ESP32** connected to a **pH probe sensor (0–14 
 ### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,dart&theme=dark" alt="C++, Python, Java, JavaScript, TypeScript, Dart" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,js,ts,dart&theme=dark" alt="C++, C, Python, Java, JavaScript, TypeScript, Dart" />
 </p>
 
 ### Web, Backend & Databases
