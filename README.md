@@ -186,7 +186,7 @@ Through academic and personal projects, I am building experience in:
 <tr>
 <td width="50%" valign="top">
 
-<h3>🏛️ Navig8 EFAC Resource Management System</h3>
+<h3>🏛️ <a href="https://github.com/Navigate-ResourceManagementSystem/resource-management-system">Navig8 EFAC Resource Management System</a></h3>
 <em>Faculty Resource Booking Platform · Team A-Team</em>
 <br><br>
 <img src="https://img.shields.io/badge/NAVIG8_EFAC-Mid--Evaluation_Stage-F97316?style=flat-square" />
@@ -200,7 +200,7 @@ Through academic and personal projects, I am building experience in:
 </td>
 <td width="50%" valign="top">
 
-<h3>🔭 More on GitHub</h3>
+<h3>🔭 <a href="https://github.com/VimukthiUdeshan?tab=repositories">More on GitHub</a>a</h3>
 <em>Coursework, experiments and smaller builds</em>
 
 <p>Explore the rest of my repositories for more projects across IoT, mobile, machine learning and cloud.</p>
