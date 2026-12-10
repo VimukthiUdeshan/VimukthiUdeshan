@@ -62,282 +62,154 @@ Through academic and personal projects, I am building experience in:
 
 ## Featured Projects
 
-<!--
-ADD A PROJECT:
-Copy a complete <details open>...</details> block.
-Update its title, description, table, and repository link.
-Use <details> to make the project collapsed initially.
--->
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<details>
-<summary><b>TropicStore — Smart Fruit Ripening Chamber</b></summary>
-
-<br />
-
-An **IoT-based smart fruit ripening chamber** designed to provide an automated and controlled environment for fruit ripening.
-
-The system uses an ESP32 to monitor environmental conditions and control actuators, with MQTT, AWS IoT, and a dedicated mobile application supporting remote monitoring and control.
+<h3>🍍 <a href="https://github.com/TropicStore/TropicStore">TropicStore</a></h3>
+<em>Smart Fruit Preservation &amp; Ripening Chamber</em>
+<br><br>
+<img src="https://img.shields.io/badge/Integrated-Device_%E2%86%92_Cloud_%E2%86%92_Mobile-0EA5E9?style=flat-square" />
 
-| Area | Details |
-| :--- | :--- |
-| Domain | Embedded Systems · IoT · Cloud Integration |
-| Core technologies | ESP32 · MQTT · AWS IoT |
-| Chamber controls | Exhaust fan, servo-operated ventilation door, mist maker, and lighting |
-| Objective | Reduce continuous manual monitoring through automated chamber control |
-
-<!--
-Add when ready:
-**My contribution:** Describe your firmware, hardware, app, or cloud work.
--->
-
-<a href="https://github.com/TropicStore/TropicStore">
-  <img src="https://img.shields.io/badge/View_Repository-TropicStore-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View TropicStore repository" />
-</a>
+<p>IoT chamber where an ESP32 monitors temperature, humidity and ethylene, and drives a fan, servo vent, mist maker and lighting to hold ideal storage or ripening conditions. Telemetry flows through AWS IoT Core into DynamoDB, and a React Native app shows live readings, history, batch freshness and alerts, with AUTO/MANUAL control and Cognito sign-in.</p>
 
-</details>
-
-<details>
-<summary><b>StuDZ — University Student Companion App</b></summary>
-
-<br />
-
-A cross-platform **mobile app for engineering undergraduates** that brings timetables, attendance, exams, GPA, notes and a campus community into one place. It is built around the **Faculty of Engineering Student Guide 2026**, so the module, lecturer and elective data is built into the app.
-
-| Area | Details |
-| :--- | :--- |
-| Domain | Mobile Development · Backend & Security · Gemini API Integration |
-| Core technologies | React Native · Expo · TypeScript · Supabase · Gemini API |
-| Status | **In active development** · Android builds via EAS |
+<p><code>ESP32</code> <code>MQTT</code> <code>AWS IoT Core</code> <code>DynamoDB</code> <code>API Gateway</code> <code>Lambda</code> <code>Cognito</code> <code>React Native</code> <code>TypeScript</code></p>
 
-### Key Features
+<a href="https://github.com/TropicStore/TropicStore"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-- **Timetable Extraction with Gemini API:** Students upload a PDF or photo of their timetable. A Supabase Edge Function sends it to the Gemini API, which returns structured JSON. Lecturers are matched against the staff directory, and a review screen lets students correct every entry before it is saved.
-- **Semester Setup:** Compulsory, elective and optional modules, with elective credit groups taken from the handbook.
-- **Hybrid Attendance:** Online participation limits per module, labs attended in person, and adaptive notification polls after each class.
-- **Live Class Countdown:** A circular progress ring during lectures, with a one-tap join link for online sessions.
-- **Exams & Revision Tracking:** Exam countdowns with per-module syllabus coverage.
-- **GPA Tools:** The handbook grading scale, re-sit and repeat caps, class honours, and past-semester grade entry.
-- **Notes:** Typed, handwritten (SVG canvas) and photo notes organised by module and topic, with sharing to the community.
-- **Community & Groups:** Posts with photos, comments and reporting, plus private invite-code groups with realtime chat.
-- **Account Security:** University-email registration enforced by database triggers, email confirmation, Row Level Security, rate limits, and automatic hiding of repeatedly reported content.
-- **Admin Website:** A web panel for the module catalog, lecturers, academic calendar, announcements, moderation and users.
+</td>
+<td width="50%" valign="top">
 
-### Technology Stack
-
-| Component | Technologies |
-| :--- | :--- |
-| Mobile Application | React Native · Expo (SDK 54) · TypeScript · Expo Router |
-| Backend & Database | Supabase Auth · PostgreSQL · Row Level Security · Realtime · Storage |
-| Serverless | Supabase Edge Functions (Deno) |
-| Document Understanding | Gemini API (image and PDF input, structured JSON output) |
-| Graphics & Device | react-native-svg · expo-notifications · expo-image-picker |
-| Build & Release | EAS Build (Android APK) |
-| Admin Panel | HTML · CSS · JavaScript |
+<h3>🎓 StuDZ</h3>
+<em>University Student Companion App</em>
+<br><br>
+<img src="https://img.shields.io/badge/Completed-Actively_Maintained-22C55E?style=flat-square" />
 
-<!--
-<a href="https://github.com/VimukthiUdeshan/StuDZ">
-  <img src="https://img.shields.io/badge/View_Repository-StuDZ-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View StuDZ repository" />
-</a>
--->
+<p>Cross-platform app for engineering undergraduates covering timetables, attendance, exams, GPA tools, notes and a campus community. Students upload a timetable PDF or photo and Gemini extracts it into structured JSON for review. Secured with Row Level Security, rate limits and moderation, plus a separate admin website. Shipped as Android builds via EAS.</p>
 
-</details>
+<p><code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code> <code>Edge Functions (Deno)</code> <code>Gemini API</code></p>
 
-<details>
-<summary><b>RescueMesh — AI-Assisted Flood Emergency Response</b></summary>
+<img src="https://img.shields.io/badge/COMING-SOON-3B2A6B?style=for-the-badge&logo=github&logoColor=white" />
 
-<br />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-A flood emergency response project combining a **mobile application, registration website, administrative dashboard, and backend services** to support rescue-request management.
+<h3>🌊 <a href="https://github.com/VimukthiUdeshan/RescueMesh-Disaster-Rescue_Long-Range-Communication-System">RescueMesh</a></h3>
+<em>AI-Assisted Flood Emergency Response</em>
+<br><br>
+<img src="https://img.shields.io/badge/SLIOT_2026-Semifinalist-F59E0B?style=flat-square" />
 
-The software processes SOS messages, associates requests with registered household information, predicts message severity using **machine learning**, and uses **Google Gemini** for concise summaries and suggested responses.
+<p>Mobile app, registration website, admin dashboard and backend for managing flood rescue requests. SOS messages are linked to registered households, classified by severity with TF-IDF and a 100-tree Random Forest, then summarised by Gemini 2.5 Flash with suggested operator replies.</p>
 
-**Recognition:** SLIOT 2026 — **Semifinalist**
+<p><code>Flutter</code> <code>Node.js</code> <code>Express</code> <code>Firestore</code> <code>Python</code> <code>scikit-learn</code> <code>Flask</code> <code>Gemini 2.5 Flash</code></p>
 
-### Key Features
+<a href="https://github.com/VimukthiUdeshan/RescueMesh-Disaster-Rescue_Long-Range-Communication-System"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-- **SOS Processing:** Receives alerts, checks active device registration, and checks for repeated messages within a 60-second window.
-- **Incident Context:** Associates requests with registered household details, family size, and home coordinates.
-- **ML-Based Severity Classification:** Uses **TF-IDF text features** and a **Random Forest classifier with 100 decision trees**, served through a Flask API.
-- **Emergency Button Handling:** Assigns predefined severity levels to critical and general button alerts.
-- **AI Summaries:** Uses **Gemini 2.5 Flash** to summarise longer messages, with instructions to retain Sinhala for Sinhala requests.
-- **Suggested Responses:** Generates short, context-aware reply suggestions for operators.
-- **Gateway Reply Queue:** Stores submitted responses for gateway retrieval and tracks gateway-reported send status.
-- **Incident History:** Maintains alert records, response history, timestamps, and handling status in Cloud Firestore.
+</td>
+<td width="50%" valign="top">
 
-### Technology Stack
+<h3>☁️ <a href="https://github.com/VR-Force/cloud-based-multi-tenant-ai-platform">AI Business Automation Platform</a></h3>
+<em>Beauty of Cloud 2.0 · Team VR Force</em>
+<br><br>
+<img src="https://img.shields.io/badge/Beauty_of_Cloud_2.0-1st_Runner--Up-A855F7?style=flat-square" />
 
-| Component | Technologies |
-| :--- | :--- |
-| Mobile Application | Flutter · Dart |
-| Backend | Node.js · Express.js |
-| Database | Firebase Cloud Firestore |
-| Severity Classification | Python · scikit-learn · TF-IDF · Random Forest |
-| ML Prediction API | Flask |
-| Summaries & Reply Suggestions | Google Gemini 2.5 Flash |
+<p>Cloud architecture proposal and dashboard demo for task-specific AI assistants, designed around tenant isolation, human approval for sensitive actions, auditability and cost control.</p>
 
-### Repositories
+<p><code>React</code> <code>TypeScript</code> <code>AWS Bedrock</code> <code>Lambda</code> <code>API Gateway</code> <code>Cognito</code> <code>S3</code> <code>CloudFront</code> <code>SQS</code> <code>Step Functions</code> <code>DynamoDB</code> <code>Aurora PostgreSQL</code></p>
 
-| Component | Repository |
-| :--- | :--- |
-| **Mobile Application** | [View App](https://github.com/VimukthiUdeshan/Rescue-Mesh) |
-| **Registration Website** | [View Registration Site](https://github.com/VimukthiUdeshan/Rescue-Mesh-Registration-Site) |
-| **Administrative Dashboard** | [View Dashboard](https://github.com/VimukthiUdeshan/Rescue-Mesh-Official-Dashboard) |
-| **Backend** | [View Backend](https://github.com/VimukthiUdeshan/Rescue-Mesh-Backend) |
-| **ML Model & Prediction API** | Repository link coming soon |
+<a href="https://github.com/VR-Force/cloud-based-multi-tenant-ai-platform"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<!--
-ADD YOUR ML REPOSITORY:
-Replace "Repository link coming soon" in the table above with:
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[View ML Repository](YOUR_ML_REPOSITORY_URL)
--->
+<h3>🛡️ <a href="https://github.com/VimukthiUdeshan/phishguard">PhishGuard</a></h3>
+<em>Phishing URL &amp; SMS Spam Detection</em>
+<br><br>
+<img src="https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square" />
 
+<p>Compares Logistic Regression, Random Forest, XGBoost and fine-tuned DistilBERT on de-duplicated splits (607,195 URLs, 5,171 SMS). DistilBERT reached <b>F1 0.935</b> on URLs and <b>0.963</b> on SMS. SHAP exposed and corrected a benchmark bias. Served via a Dockerised FastAPI service, web UI and Chrome extension that explain each prediction, with tests and CI.</p>
 
-<!--
-FUTURE UPDATES:
-- Add screenshots or a demo video.
-- Add your specific contributions within the team.
-- Update the IoT integration status after testing.
-- Add model evaluation results once measured on held-out data.
--->
+<p><code>Python</code> <code>scikit-learn</code> <code>XGBoost</code> <code>PyTorch</code> <code>Transformers</code> <code>SHAP</code> <code>FastAPI</code> <code>Docker</code> <code>Chrome Extension</code> <code>GitHub Actions</code></p>
 
-</details>
+<a href="https://github.com/VimukthiUdeshan/phishguard"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<details>
-<summary><b>AI Business Automation Platform — Beauty of Cloud 2.0</b></summary>
+</td>
+<td width="50%" valign="top">
 
-<br />
+<h3>🛒 <a href="https://github.com/VimukthiUdeshan/shelfy-ai">Shelfy AI</a></h3>
+<em>NLP Supermarket Shopping Assistant</em>
+<br><br>
+<img src="https://img.shields.io/badge/CO3251-NLP_Coursework-3B82F6?style=flat-square" />
 
-A cloud solution concept and dashboard demo developed by **Team VR Force** for **Beauty of Cloud 2.0**, achieving **1st Runner-Up**.
+<p>Desktop chatbot for supermarket entrances. Shoppers type a grocery list in plain English; it extracts items with NLTK, maps them to shelf locations across 101 products and 18 zones, recovers from typos, and exports a PDF shopping list.</p>
 
-The proposed platform enables businesses to create task-specific AI assistants that use authorised company information and approved tools to handle requests such as order cancellations, appointment bookings, customer complaints, and document preparation.
+<p><code>Python</code> <code>NLTK</code> <code>CustomTkinter</code> <code>Firebase</code> <code>ReportLab</code></p>
 
-The design focuses on keeping each business’s data separate, requiring human approval for sensitive actions, maintaining audit records, and controlling usage costs.
+<a href="https://github.com/VimukthiUdeshan/shelfy-ai"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-| Area | Details |
-| :--- | :--- |
-| Team | VR Force |
-| Competition | Beauty of Cloud 2.0 |
-| Achievement | 1st Runner-Up |
-| Deliverables | Cloud architecture proposal and dashboard demo |
-| Demo frontend | React · TypeScript |
-| Proposed cloud platform | Amazon Web Services (AWS) |
-| Architecture components | Amazon Bedrock · Lambda · API Gateway · Cognito · S3 · CloudFront · SQS · Step Functions · DynamoDB · Aurora PostgreSQL |
-| Design priorities | Tenant isolation · Human approval · Auditability · Cost control |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Dashboard Demo
+<h3>🌱 <a href="https://github.com/Rifthy2003/Smart-Farming">Smart Farming</a></h3>
+<em>Crop Advisory &amp; Soil Monitoring</em>
+<br><br>
+<img src="https://img.shields.io/badge/Domain-IoT_%C2%B7_Mobile_%C2%B7_AI-10B981?style=flat-square" />
 
-The dashboard includes interfaces for an operational overview, knowledge management, conversations, orders, analytics, and security settings.
+<p>Flutter app combining live ESP32 soil readings (pH, EC, humidity, temperature) with weather data and AI to recommend crops, identify plant problems and answer farming questions. Available in English, Sinhala and Tamil.</p>
 
-### Proposed Architecture
+<p><code>Flutter</code> <code>ESP32</code> <code>Firebase</code> <code>Gemini</code> <code>PlantNet</code> <code>OpenWeather</code> <code>Flask</code></p>
 
-- **AI assistance:** Use Amazon Bedrock with retrieval of relevant, authorised business documents.
-- **Controlled actions:** Validate permissions and require approval before sensitive operations.
-- **Workflow management:** Use SQS and Step Functions for queued tasks and approval workflows.
-- **Business data isolation:** Apply tenant-aware access controls across application and storage layers.
-- **Operational visibility:** Track task progress, usage, spending, and action records.
+<a href="https://github.com/Rifthy2003/Smart-Farming"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-**Project scope:** A competition prototype demonstrating the dashboard and proposed architecture; the full production platform was not implemented.
+</td>
+<td width="50%" valign="top">
 
-<!--
-ADD YOUR REPOSITORY:
-Replace "Repository: Coming soon." above with the following line,
-then replace YOUR_REPOSITORY_URL with your GitHub repository link.
+<h3>⚡ Load-Balanced Parallel GNN Inference</h3>
+<em>High Performance Computing Project</em>
+<br><br>
+<img src="https://img.shields.io/badge/Status-In_Progress-EAB308?style=flat-square" />
 
-[View Repository →](YOUR_REPOSITORY_URL)
--->
-<a href="https://github.com/VR-Force/cloud-based-multi-tenant-ai-platform">
-  <img src="https://img.shields.io/badge/View_Repository-Cloud_AI_Platform-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Cloud AI Platform repository" />
-</a>
+<p>C/C++ inference engine for Graph Neural Networks over large collections of small graphs, parallelised with OpenMP and comparing scheduling strategies to balance work evenly across CPU cores.</p>
 
-</details>
+<p><code>C/C++</code> <code>OpenMP</code></p>
 
-<details>
-<summary><b>Shelfy AI — NLP Supermarket Shopping Assistant</b></summary>
+<img src="https://img.shields.io/badge/PRIVATE-REPOSITORY-3B2A6B?style=for-the-badge&logo=github&logoColor=white" />
 
-<br />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-A desktop chatbot designed for a supermarket entrance. Shoppers type their grocery list in plain English, and the assistant finds each item, shows its shelf location, and exports a printable PDF shopping list.
+<h3>🏛️ Navig8 EFAC Resource Management System</h3>
+<em>Faculty Resource Booking Platform · Team A-Team</em>
+<br><br>
+<img src="https://img.shields.io/badge/NAVIG8_EFAC-Mid--Evaluation_Stage-F97316?style=flat-square" />
 
-Developed for **CO3251 – Natural Language Processing** at the University of Sri Jayewardenepura.
+<p>Full-stack system for booking the Faculty of Engineering’s shared lab instruments, studio cameras, laptops and rooms under per-facility rules. Supports instant or approval-based bookings, equipment checkout and return, fault reporting and an append-only audit trail across six roles. Double bookings are blocked by row locking plus a PostgreSQL exclusion constraint, verified with a two-client race test.</p>
 
-### Key Features
+<p><code>Angular</code> <code>TypeScript</code> <code>Django REST Framework</code> <code>Python</code> <code>PostgreSQL</code> <code>Docker Compose</code> <code>Caddy</code> <code>GitHub Actions</code> <code>OpenAPI</code> <code>Postman</code></p>
 
-- **NLP Item Extraction:** Uses NLTK tokenization, POS tagging, and lemmatization, with a noise-word filter, to pull grocery items out of free-form sentences.
-- **Product Lookup:** Searches a database of 101 products across 18 shelf zones, using exact matching first and then fuzzy matching.
-- **Typo Recovery:** Suggests close matches with one-tap *Yes / No* buttons (for example, "chokolate" → "milk chocolate").
-- **PDF Shopping List:** Exports the cart with shelf locations, date, and time using ReportLab.
-- **Accounts and History:** Supports email, Google, and guest sign-in, with trips saved to Firebase Realtime Database.
+<a href="https://github.com/Navigate-ResourceManagementSystem/resource-management-system"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-### Technology Stack
+</td>
+<td width="50%" valign="top">
 
-| Component | Technologies |
-| :--- | :--- |
-| Language | Python |
-| NLP | NLTK · WordNet · difflib |
-| Desktop GUI | CustomTkinter |
-| Authentication & Storage | Firebase Auth · Realtime Database · Google OAuth2 |
-| PDF Export | ReportLab |
+<h3>🔭 More on GitHub</h3>
+<em>Coursework, experiments and smaller builds</em>
 
-<a href="https://github.com/VimukthiUdeshan/shelfy-ai">
-  <img src="https://img.shields.io/badge/View_Repository-Shelfy_AI-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Shelfy AI repository" />
-</a>
+<p>Explore the rest of my repositories for more projects across IoT, mobile, machine learning and cloud.</p>
 
-</details>
+<a href="https://github.com/VimukthiUdeshan?tab=repositories"><img src="https://img.shields.io/badge/ALL-REPOSITORIES-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<details>
-<summary><b>Load-Balanced Parallel GNN Inference — HPC Project</b>&nbsp;</summary>
-
-<br />
-
-A High Performance Computing project on **parallel Graph Neural Network (GNN) inference for large collections of small graphs**.
-
-The goal is to build a **C/C++ inference engine**, parallelise it with **OpenMP**, and compare **scheduling strategies** to distribute workload evenly across CPU cores.
-
-| Area | Details |
-| :--- | :--- |
-| Domain | Parallel Programming · Multicore Computing · Performance Evaluation |
-| Core technologies | C/C++ · OpenMP |
-| Focus | Load balancing and scheduling strategy comparison |
-| Status | **In progress** |
-
-</details>
-
-<details>
-<summary><b>Smart Farming — AI-Assisted Crop Advisory & Soil Monitoring</b></summary>
-
-<br />
-
-A **Flutter mobile application** that helps farmers make data-driven decisions without needing prior agricultural knowledge. It combines **live soil sensor readings, local weather data, and AI** to recommend suitable crops, identify plant problems, and answer farming questions.
-
-Soil data is collected by an **ESP32** connected to a **pH probe sensor (0–14 pH)** and an **RS485 3-in-1 soil sensor (EC, humidity, and temperature)**, and streamed to the app through **Firebase Realtime Database** for real-time field monitoring.
-
-### Key Features
-
-- **Crop Recommendation:** Combines soil pH, EC, moisture, temperature, soil type, and live weather to suggest suitable crops, with manual input when no sensor is connected.
-- **Live Soil Monitoring:** Animated gauges for pH, EC, soil humidity, and soil temperature, updated from the ESP32 through Firebase.
-- **Plant Doctor:** Take or upload a plant photo for identification using the **PlantNet API**, with past results saved in scan history.
-- **AI Assistant:** A **Google Gemini** chatbot that answers farming questions in plain language.
-- **Weather Insights:** Current conditions and forecasts through the **OpenWeather API**.
-- **Multilingual Support:** English, Sinhala, and Tamil.
-- **Authentication:** Email and Google sign-in with Firebase Auth.
-
-### Technology Stack
-
-| Component | Technologies |
-| :--- | :--- |
-| Mobile Application | Flutter · Dart |
-| Microcontroller | ESP32 |
-| Sensors | pH probe sensor (0–14 pH) · RS485 3-in-1 EC, humidity, and temperature soil sensor |
-| Backend & Database | Firebase Auth · Cloud Firestore · Realtime Database |
-| AI & APIs | Google Gemini · PlantNet · OpenWeather |
-| Crop Scoring Module | Python · Flask |
-
-<a href="https://github.com/Rifthy2003/Smart-Farming">
-  <img src="https://img.shields.io/badge/View_Repository-Smart_Farming-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="View Smart Farming repository" />
-</a>
-
-</details>
+</td>
+</tr>
+</table>
 
 ---
 
