@@ -145,7 +145,7 @@ Through academic and personal projects, I am building experience in:
 <br><br>
 <img src="https://img.shields.io/badge/CO3251-NLP_Coursework-3B82F6?style=flat-square" />
 
-<p>Desktop chatbot for supermarket entrances. Shoppers type a grocery list in plain English; it extracts items with NLTK, maps them to shelf locations across 101 products and 18 zones, recovers from typos, and exports a PDF shopping list.</p>
+<p>A chatbot for supermarket entrances. Shoppers type a grocery list in plain English; it extracts items with NLTK, maps them to shelf locations across 101 products and 18 zones, recovers from typos, and exports a PDF shopping list.</p>
 
 <p><code>Python</code> <code>NLTK</code> <code>CustomTkinter</code> <code>Firebase</code> <code>ReportLab</code></p>
 
@@ -200,7 +200,7 @@ Through academic and personal projects, I am building experience in:
 </td>
 <td width="50%" valign="top">
 
-<h3>🔭 <a href="https://github.com/VimukthiUdeshan?tab=repositories">More on GitHub</a>a</h3>
+<h3>🔭 <a href="https://github.com/VimukthiUdeshan?tab=repositories">More on GitHub</a></h3>
 <em>Coursework, experiments and smaller builds</em>
 
 <p>Explore the rest of my repositories for more projects across IoT, mobile, machine learning and cloud.</p>
